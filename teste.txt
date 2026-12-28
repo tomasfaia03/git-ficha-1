@@ -1,0 +1,3 @@
+Ficha Prática 8 — Programação II
+Primeiro exercício de controlo de versões com Git.
+Autor: Tomás Faia
